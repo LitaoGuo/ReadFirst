@@ -1,0 +1,30 @@
+{
+ "method": "ReadFirst",
+ "result_status": "release",
+ "datasets": {
+  "videomme_long": {
+   "adapter_kind": "full_video",
+   "qids": "config/subsets/worldmm_videomme_long_900.qids",
+   "qa_file": "data/Video-MME/videomme/test-00000-of-00001.parquet",
+   "media_root": "data/Video-MME/videos_official/data",
+   "memory_builder": {
+    "builder_kind": "hour_video_srt",
+    "profile_family": "hour_video",
+    "subtitle_dir": "data/Video-MME/subtitle_official_plus_stepfun_sync_chunked",
+    "media_root": "data/Video-MME/videos_official/data",
+    "visual_memory_dir": "output/memory/videomme_long/visual_memory",
+    "multiscale_memory_dir": "output/memory/videomme_long/multiscale_memory",
+    "scales": [
+     "10sec",
+     "30sec",
+     "3min",
+     "10min"
+    ],
+    "query_time_policy": "none",
+    "semantic_memory": "on_demand_from_cited_episodic_evidence",
+    "visual_memory_interval_seconds": 10
+   },
+   "output": "output/eval/videomme_long_captioned.json"
+  }
+ }
+}
